@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.savaskalkan/snapp",
+  "title": "Snapp",
+  "description": "Build and change mobile apps, websites and games by describing them, in your own Snapp account.",
+  "version": "1.0.0",
+  "websiteUrl": "https://snappai.co/connect",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://snappai.co/mcp"
+    }
+  ]
+}
