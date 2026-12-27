@@ -26,6 +26,8 @@ Then run `/mcp` and sign in.
 
 **ChatGPT.** Settings, Connectors, add a custom connector (developer mode) with the address above.
 
+**Muse.** Ask in the chat: "Create a custom connector for https://snappai.co/mcp".
+
 **Any other MCP client** that supports remote servers with OAuth:
 
 ```json
