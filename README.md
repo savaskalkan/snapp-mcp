@@ -24,12 +24,6 @@ claude mcp add --transport http snapp https://snappai.co/mcp
 
 Then run `/mcp` and sign in.
 
-**Codex CLI**
-
-```bash
-codex mcp add snapp --url https://snappai.co/mcp
-```
-
 **ChatGPT.** Settings, Connectors, add a custom connector (developer mode) with the address above.
 
 **Any other MCP client** that supports remote servers with OAuth:
