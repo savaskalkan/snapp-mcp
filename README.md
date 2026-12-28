@@ -24,6 +24,16 @@ claude mcp add --transport http snapp https://snappai.co/mcp
 
 Then run `/mcp` and sign in.
 
+**Cursor.** Add this to `~/.cursor/mcp.json` (or Settings, MCP, Add new server), then sign in when Cursor asks:
+
+```json
+{
+  "mcpServers": {
+    "snapp": { "url": "https://snappai.co/mcp" }
+  }
+}
+```
+
 **ChatGPT.** Settings, Connectors, add a custom connector (developer mode) with the address above.
 
 **Muse.** Ask in the chat: "Create a custom connector for https://snappai.co/mcp".
@@ -84,6 +94,12 @@ It cannot send your apps to the stores or delete them, buy anything, or see your
 Snapp gets only what the assistant sends for your request, not the rest of your chat. The assistant gets your name, email, app names, their status and your credits. Read the [privacy policy](https://snappai.co/privacy).
 
 To disconnect, open [Account](https://snappai.co/account) in Snapp and press Disconnect, or remove Snapp in your assistant. Access ends at once.
+
+## Listings
+
+- Official MCP Registry: `io.github.savaskalkan/snapp`
+- [Glama](https://glama.ai/mcp/connectors/io.github.savaskalkan/snapp)
+- [Claude connector directory](https://claude.ai/directory/connectors/snapp)
 
 ## Help
 
