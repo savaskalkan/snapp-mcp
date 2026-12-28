@@ -2,7 +2,7 @@
 
 # Snapp MCP server
 
-Build real mobile apps (iPhone and Android), websites and games from your AI assistant. Describe what you want in the chat, and [Snapp](https://snappai.co) builds it in your own account. Then change it in your own words.
+Build real mobile apps (iPhone and Android), websites and games from your AI assistant. Describe what you want in the chat, and [Snapp](https://snappai.co) builds it in your own account. Change it in your own words, then publish it to the App Store and Google Play from Snapp in one tap.
 
 This is a hosted (remote) MCP server. There is nothing to install or run.
 
@@ -62,6 +62,10 @@ On the sign-in page you choose what the assistant may do: build and change apps,
 
 Building takes a few minutes and goes on if you close the chat. Ask for the status, then open the link to see your app. To try a mobile app on your phone, open it in the Snapp app ([App Store and Google Play](https://snappai.co)).
 
+## Publish to the stores in one tap
+
+When the app is ready, open it in Snapp and press Publish. Snapp prepares the release and sends it to the App Store and Google Play for you: no Xcode, no Android Studio, no build setup. Publishing needs a paid Snapp plan. The assistant can follow the release with `get_store_status`; pressing Publish stays with you in Snapp.
+
 ## Tools
 
 | Tool | Access | What it does |
@@ -80,7 +84,7 @@ Scopes: `apps:read` and `apps:write`.
 
 ## What it cannot do
 
-It cannot send your apps to the stores or delete them, buy anything, or see your keys, code or database. With "Only let it look" it cannot build or change anything either.
+It cannot delete your apps, buy anything, or see your keys, code or database. Sending an app to the stores is one tap for you in Snapp; the assistant cannot press it for you. With "Only let it look" it cannot build or change anything either.
 
 ## Good to know
 
