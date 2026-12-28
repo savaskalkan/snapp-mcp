@@ -106,6 +106,6 @@ To disconnect, open [Account](https://snappai.co/account) in Snapp and press Dis
 - Guide: [snappai.co/connect](https://snappai.co/connect)
 - Problems and ideas: open an issue here, or write to snappaico@gmail.com
 
-The server itself runs inside Snapp and is not open source. This repository holds its documentation and registry files, under the MIT license.
+The server itself runs inside Snapp and is not open source. This repository holds its documentation, its registry file and a small plugin (`.cursor-plugin/plugin.json`, `mcp.json` and one skill) that adds the server to editors that load plugins, under the MIT license.
 
 Snapp is made by Sincapp Mobi LTD.

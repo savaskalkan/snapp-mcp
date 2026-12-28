@@ -1,0 +1,14 @@
+{
+  "name": "snapp",
+  "version": "1.0.0",
+  "description": "Build native iOS and Android apps, websites and games from a description, in your own Snapp account, then change, share and restore them.",
+  "author": {
+    "name": "Sincapp Mobi LTD",
+    "email": "snappaico@gmail.com"
+  },
+  "homepage": "https://snappai.co/connect",
+  "repository": "https://github.com/savaskalkan/snapp-mcp",
+  "license": "MIT",
+  "keywords": ["app-builder", "mobile-app", "react-native", "expo", "website-builder", "game", "no-code", "mcp"],
+  "logo": "assets/icon.png"
+}
