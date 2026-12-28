@@ -3,8 +3,21 @@
   "name": "io.github.savaskalkan/snapp",
   "title": "Snapp",
   "description": "Build iOS and Android apps, websites and games by chat. One-tap store publishing in Snapp.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://snappai.co/connect",
+  "repository": {
+    "url": "https://github.com/savaskalkan/snapp-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://snappai.co/logo-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
