@@ -2,6 +2,8 @@
 
 # Snapp MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-savaskalkan-snapp-mcp-ef43f247/badge.svg)](https://www.tensorblock.co/mcp/servers/github-savaskalkan-snapp-mcp-ef43f247)
+
 Build real mobile apps (iPhone and Android), websites and games from your AI assistant. Describe what you want in the chat, and [Snapp](https://snappai.co) builds it in your own account. Then change it in your own words.
 
 This is a hosted (remote) MCP server. There is nothing to install or run.
